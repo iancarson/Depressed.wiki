@@ -7,7 +7,3 @@ This is a Project aimed at helping people self diagnose themselves if they are d
 ***
 
 ***
-
-***
-
-***
